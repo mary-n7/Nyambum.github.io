@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mary Macharia Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #4a90e2;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      text-align: center;
+      background: #333;
+      padding: 10px 0;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      color: #4a90e2;
+    }
+    section {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    section h2 {
+      text-align: center;
+      color: #4a90e2;
+    }
+    #about img {
+      display: block;
+      margin: 0 auto 15px;
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #4a90e2;
+    }
+    ul {
+      max-width: 600px;
+      margin: 0 auto;
+      padding-left: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #333;
+      color: white;
+      margin-top: 20px;
+    }
+    footer p {
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>Mary Macharia</h1>
+    <p>Instrumentation & Control Engineer | Aspiring Data Analyst</p>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="https://drive.google.com/uc?export=view&id=1gXIFr6gcv50pM5a6bo2Xx-WVJvmidFK2" alt="Mary Macharia">
+    <p>
+      Hi, I'm <strong>Mary Macharia</strong>. I have a background in 
+      <strong>Instrumentation and Control Engineering</strong>, with hands-on experience in:
+    </p>
+    <ul>
+      <li>Designing and building Printed Circuit Boards (PCBs)</li>
+      <li>Electrical wiring and circuit design</li>
+      <li>Working with embedded systems</li>
+    </ul
